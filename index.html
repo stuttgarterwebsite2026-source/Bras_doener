@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>BRA'S – Döner, Pizza & mehr in Böblingen</title>
+  <meta name="description" content="BRA'S Imbiss · Restaurant · Bar in Böblingen. Frischer Döner, Pizza, Pide & mehr – zum Mitnehmen oder liefern lassen." />
+  <meta name="theme-color" content="#14110f" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BRA'S – Döner, Pizza & mehr in Böblingen" />
+  <meta property="og:description" content="Frischer Döner, Pizza, Pide & mehr – zum Mitnehmen oder liefern lassen." />
+  <meta property="og:type" content="restaurant" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <link rel="apple-touch-icon" href="assets/img/logo.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#start" class="brand" aria-label="BRA'S Start">
+        <img src="assets/img/logo.png" alt="BRA'S Logo" />
+        <span class="brand-text">Imbiss · Restaurant · Bar</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hauptnavigation" data-i18n-attr="aria-label:nav.menuAria">
+        <a href="#start" data-i18n="nav.home">Start</a>
+        <a href="#menu" data-i18n="nav.menu">Menü</a>
+        <a href="#hours" data-i18n="nav.hours">Öffnungszeiten</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-toggle" role="group" aria-label="Sprache / Language">
+          <button type="button" data-lang-btn="de" aria-pressed="true">DE</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-controls="mobileMenu" aria-expanded="false" data-i18n-attr="aria-label:nav.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== MOBILE MENU ===================== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-top">
+      <img src="assets/img/logo.png" alt="BRA'S Logo" />
+      <button class="mm-close" id="mmClose" aria-label="Menü schließen" data-i18n-attr="aria-label:nav.closeMenu">&times;</button>
+    </div>
+    <nav>
+      <a href="#start"><span data-i18n="nav.home">Start</span><span class="arr">→</span></a>
+      <a href="#menu"><span data-i18n="nav.menu">Menü</span><span class="arr">→</span></a>
+      <a href="#hours"><span data-i18n="nav.hours">Öffnungszeiten</span><span class="arr">→</span></a>
+      <a href="#contact"><span data-i18n="nav.contact">Kontakt</span><span class="arr">→</span></a>
+    </nav>
+    <div class="mm-footer">
+      <div class="mm-lang-row">
+        <span>Sprache / Language</span>
+        <div class="lang-toggle" role="group" aria-label="Sprache / Language">
+          <button type="button" data-lang-btn="de">DE</button>
+          <button type="button" data-lang-btn="en">EN</button>
+        </div>
+      </div>
+      <div class="mm-cta">
+        <a class="btn btn-primary" href="tel:+4970314299956"><span data-i18n="hero.cta.call">Anrufen &amp; Bestellen</span></a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Talstra%C3%9Fe%2018%2C%2071032%20B%C3%B6blingen" target="_blank" rel="noopener"><span data-i18n="hero.cta.route">Route planen</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="start">
+    <!-- Food-Foto: bei Bedarf die src austauschen (lizenzfrei, Unsplash). -->
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1600&q=80" alt="" aria-hidden="true" onerror="this.remove()" />
+    <div class="container hero-grid">
+      <span class="hero-eyebrow" data-i18n="hero.eyebrow">Imbiss · Restaurant · Bar</span>
+      <h1 data-i18n-html="hero.title">Echter Genuss vom Spieß.</h1>
+      <p class="lead" data-i18n="hero.subtitle">Frischer Döner, knusprige Pide, Pizza aus dem Ofen &amp; mehr – mitten in Böblingen. Zum Mitnehmen oder bequem liefern lassen.</p>
+
+      <div class="order-badges">
+        <span class="order-badge order-badge--take"><span class="dot"></span><span data-i18n="badge.takeaway">Zum Mitnehmen</span></span>
+        <span class="order-badge order-badge--deliver"><span class="dot"></span><span data-i18n="badge.delivery">Liefern lassen</span></span>
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:+4970314299956">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="hero.cta.call">Anrufen &amp; Bestellen</span>
+        </a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Talstra%C3%9Fe%2018%2C%2071032%20B%C3%B6blingen" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="hero.cta.route">Route planen</span>
+        </a>
+      </div>
+
+      <a href="#menu" class="scroll-hint">
+        <span data-i18n="hero.scroll">Zur Karte</span>
+        <span class="chev">↓</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY STRIP ===================== -->
+  <section class="gallery" aria-hidden="true">
+    <div class="container gallery-grid">
+      <figure data-label="Döner"><img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=700&q=80" alt="Döner" loading="lazy" onerror="this.closest('figure').classList.add('img-fallback'); this.remove()"></figure>
+      <figure data-label="Pizza"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Pizza" loading="lazy" onerror="this.closest('figure').classList.add('img-fallback'); this.remove()"></figure>
+      <figure data-label="Burger"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Burger" loading="lazy" onerror="this.closest('figure').classList.add('img-fallback'); this.remove()"></figure>
+      <figure data-label="Pommes"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80" alt="Pommes" loading="lazy" onerror="this.closest('figure').classList.add('img-fallback'); this.remove()"></figure>
+    </div>
+  </section>
+
+  <!-- ===================== MENU ===================== -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="menu.eyebrow">Unsere Karte</span>
+        <h2 class="section-title" data-i18n="menu.title">Speisekarte</h2>
+        <p class="section-sub" data-i18n="menu.subtitle">Alle Preise in Euro inkl. MwSt.</p>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"><!-- per JS aus menu-data.js --></div>
+
+      <p class="menu-foot-note" data-i18n="menu.allergenNote">Hinweis: Bei Fragen zu Allergenen und Zusatzstoffen beraten wir dich gerne telefonisch oder vor Ort.</p>
+    </div>
+  </section>
+
+  <!-- ===================== HOURS ===================== -->
+  <section class="section hours-section" id="hours">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="hours.eyebrow">Wann wir für dich da sind</span>
+        <h2 class="section-title" data-i18n="hours.title">Öffnungszeiten</h2>
+      </div>
+
+      <div class="hours-wrap reveal">
+        <div class="status-row">
+          <span class="status-pill is-closed" id="statusPill"><span class="live-dot"></span><span>…</span></span>
+        </div>
+        <table class="hours-table">
+          <tbody id="hoursTable"><!-- per JS --></tbody>
+        </table>
+        <p class="hours-note" data-i18n="hours.note">Am Wochenende durchgehend für dich da.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="contact.eyebrow">Besuch uns</span>
+        <h2 class="section-title" data-i18n="contact.title">Standort &amp; Kontakt</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="info-item">
+            <span class="info-ico">📍</span>
+            <div>
+              <div class="info-label" data-i18n="contact.addressLabel">Adresse</div>
+              <div class="info-value">Talstraße 18<br>71032 Böblingen</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-ico">📞</span>
+            <div>
+              <div class="info-label" data-i18n="contact.phoneLabel">Telefon</div>
+              <div class="info-value"><a href="tel:+4970314299956">07031 4299956</a></div>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-ico">🕒</span>
+            <div>
+              <div class="info-label" data-i18n="contact.hoursLabel">Öffnungszeiten</div>
+              <div class="info-value"><span class="status-pill is-closed" id="statusPillSmall" style="margin:0;"><span class="live-dot"></span><span>…</span></span></div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="tel:+4970314299956"><span data-i18n="contact.call">Anrufen</span></a>
+            <a class="btn btn-whatsapp" href="https://wa.me/4970314299956" target="_blank" rel="noopener"><span data-i18n="contact.whatsapp">WhatsApp</span></a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Talstra%C3%9Fe%2018%2C%2071032%20B%C3%B6blingen" target="_blank" rel="noopener"><span data-i18n="contact.route">Route mit Google Maps</span></a>
+          </div>
+        </div>
+
+        <div class="map-frame reveal">
+          <iframe
+            title="Standort von BRA'S auf Google Maps"
+            data-i18n-attr="title:contact.mapTitle"
+            src="https://www.google.com/maps?q=Talstra%C3%9Fe%2018%2C%2071032%20B%C3%B6blingen&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo.png" alt="BRA'S Logo" />
+          <p data-i18n="footer.tagline">Imbiss · Restaurant · Bar in Böblingen.</p>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer.quick">Schnellzugriff</h4>
+          <ul>
+            <li><a href="#start" data-i18n="nav.home">Start</a></li>
+            <li><a href="#menu" data-i18n="nav.menu">Menü</a></li>
+            <li><a href="#hours" data-i18n="nav.hours">Öffnungszeiten</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer.contact">Kontakt</h4>
+          <ul>
+            <li><span class="f-line">Talstraße 18</span></li>
+            <li><span class="f-line">71032 Böblingen</span></li>
+            <li><a href="tel:+4970314299956">07031 4299956</a></li>
+            <li><a href="https://wa.me/4970314299956" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer.hours">Öffnungszeiten</h4>
+          <div id="footerHours"><!-- per JS --></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footerYear">2026</span> BRA'S — <span data-i18n="footer.rights">Alle Rechte vorbehalten.</span></span>
+        <span class="legal-links">
+          <button type="button" data-modal="imprint" data-i18n="footer.imprint">Impressum</button>
+          <button type="button" data-modal="privacy" data-i18n="footer.privacy">Datenschutz</button>
+        </span>
+      </div>
+      <p style="color:var(--muted-2);font-size:.76rem;margin-top:14px;" data-i18n="footer.madeNote">Vorschau-Website · Inhalte können vom Kunden angepasst werden.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== COOKIE BANNER ===================== -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Cookie-Hinweis">
+    <p data-i18n-html="cookie.text">Wir verwenden nur technisch notwendige Speicherung.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary" id="cookieAccept" data-i18n="cookie.accept">Akzeptieren</button>
+      <button class="btn btn-ghost" id="cookieDecline" data-i18n="cookie.decline">Ablehnen</button>
+    </div>
+  </div>
+
+  <!-- ===================== LEGAL MODAL ===================== -->
+  <div class="modal-overlay" id="legalModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="legalModalTitle">Impressum</h2>
+        <button class="modal-close" id="legalModalClose" aria-label="Schließen" data-i18n-attr="aria-label:modal.close">&times;</button>
+      </div>
+      <div class="modal-body" id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="assets/js/menu-data.js"></script>
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
